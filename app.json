@@ -3,7 +3,7 @@
     "name": "ss7",
     "slug": "ss7",
     "version": "1.0.0",
-    "orientation": "portrait",
+    "orientation": "default",
     "icon": "./assets/images/icon.png",
     "scheme": "ss7",
     "userInterfaceStyle": "automatic",
